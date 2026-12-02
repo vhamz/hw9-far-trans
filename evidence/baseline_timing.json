@@ -1,0 +1,7 @@
+{
+  "seconds": 3.7232430840085726,
+  "scope": "complete four-classical-baseline CLI subprocess including imports, data loading, scoring, evaluation and file writes",
+  "per_method_seconds": "not separately measured",
+  "identical_original_metrics": true,
+  "protocol_hash": "50efd4aeb415ba6f0c66dd0793a7c2033cdc32a42b86b58eebbca3e81eaf3417"
+}

@@ -1,0 +1,176 @@
+{
+  "protocol_hash": "50efd4aeb415ba6f0c66dd0793a7c2033cdc32a42b86b58eebbca3e81eaf3417",
+  "assets": 767,
+  "users": 100,
+  "blocks": 198,
+  "users_with_blocks": 92,
+  "bound_uses_future_labels_for_diagnostics_only": true,
+  "nonempty_users": 11,
+  "movable_metric_users": 2,
+  "best_possible_mean": 0.020219663429539503,
+  "worst_possible_mean": 0.017034275772251282,
+  "rule_mean": 0.017153927465712215,
+  "ablation_only_removes_user_history": true,
+  "asof_input_dates_checked": true,
+  "hand_worked_fixture": {
+    "relevance_positions": [
+      3
+    ],
+    "relevant_count": 2,
+    "DCG": 0.5,
+    "IDCG": 1.6309297535714575,
+    "ndcg": 0.3065735963827292
+  },
+  "cases": [
+    {
+      "user_alias": "U030",
+      "relevant": [
+        "GRS014003032",
+        "GRS191213008"
+      ],
+      "rankings": {
+        "cbf": [
+          "GRS014003032",
+          "GRS015003007",
+          "GRS323003012",
+          "GRS001003037",
+          "GRS004013009",
+          "100974271034",
+          "GRS003003035",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS433003019"
+        ],
+        "rule": [
+          "GRS015003007",
+          "GRS323003012",
+          "GRS014003032",
+          "GRS001003037",
+          "GRS004013009",
+          "GRS003003035",
+          "100974271034",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS449003003"
+        ],
+        "best": [
+          "GRS014003032",
+          "GRS015003007",
+          "GRS323003012",
+          "GRS001003037",
+          "GRS004013009",
+          "100974271034",
+          "GRS003003035",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS433003019"
+        ],
+        "worst": [
+          "GRS015003007",
+          "GRS323003012",
+          "GRS014003032",
+          "GRS001003037",
+          "GRS004013009",
+          "100974271034",
+          "GRS003003035",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS433003019"
+        ]
+      },
+      "ndcg": {
+        "cbf": 0.6131471927654584,
+        "rule": 0.3065735963827292,
+        "best": 0.6131471927654584,
+        "worst": 0.3065735963827292
+      },
+      "top_ten_titles": {
+        "GRS003003035": "NATIONAL BANK OF GREECE",
+        "GRS323003012": "EUROBANK ERGASIAS SERVICES AND HOLDINGS S.A.",
+        "GRS449003003": "CENTRIC MULTIMEDIA S.A. (CR)",
+        "100974271034": "VIOHALCO SA (el-GR)",
+        "GRS426003000": "MOTOR OIL REFINERIES SA",
+        "GRS015003007": "ALPHA SERVICES AND HOLDINGS S.A.",
+        "GRS014003032": "PIRAEUS FINANCIAL HOLDINGS S.A.",
+        "GRS433003019": "ALPHA  TRUST ANDROMEDA INVESTMENT TRUST S.A. (CR)",
+        "GRS395363005": "HELLENIC EXCHANGES-ATHENS STOCK EXCHANGE S.A",
+        "GRS001003037": "ATTICA BANK S.A",
+        "GRS004013009": "BANK OF GREECE (CR)"
+      }
+    },
+    {
+      "user_alias": "U069",
+      "relevant": [
+        "GRS003003035"
+      ],
+      "rankings": {
+        "cbf": [
+          "GRS117123000",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS314003005",
+          "GRS371113002",
+          "GRS385113006",
+          "GRS438003006",
+          "GRS469003024",
+          "100974271034",
+          "GRS003003035"
+        ],
+        "rule": [
+          "GRS314003005",
+          "GRS385113006",
+          "GRS469003024",
+          "GRS117123000",
+          "GRS371113002",
+          "GRS438003006",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS003003035",
+          "100974271034"
+        ],
+        "best": [
+          "GRS117123000",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS314003005",
+          "GRS371113002",
+          "GRS385113006",
+          "GRS438003006",
+          "GRS469003024",
+          "GRS003003035",
+          "100974271034"
+        ],
+        "worst": [
+          "GRS117123000",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS314003005",
+          "GRS371113002",
+          "GRS385113006",
+          "GRS438003006",
+          "GRS469003024",
+          "100974271034",
+          "GRS003003035"
+        ]
+      },
+      "ndcg": {
+        "cbf": 0.2890648263178879,
+        "rule": 0.3010299956639812,
+        "best": 0.3010299956639812,
+        "worst": 0.2890648263178879
+      },
+      "top_ten_titles": {
+        "GRS003003035": "NATIONAL BANK OF GREECE",
+        "GRS469003024": "KRI- KRI MILK INDUSTRY S.A. (CR)",
+        "GRS371113002": "KRETA FARM S.A. (CR)",
+        "GRS224003004": "KRE.KA S.A. (CR)",
+        "100974271034": "VIOHALCO SA (el-GR)",
+        "GRS117123000": "LOULIS FOOD INGREDIENTS",
+        "GRS314003005": "MARFIN INVESTEMENT GROUP S.A.",
+        "GRS118003003": "C. SARANTOPOULOS FLOUR MILLS S.A. (CR)",
+        "GRS438003006": "FLOUR MILLS KEPENOS S.A. (CR)",
+        "GRS385113006": "EVROFARMA SA (CR)"
+      }
+    }
+  ]
+}

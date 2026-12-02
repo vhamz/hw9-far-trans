@@ -1,0 +1,18 @@
+{
+  "course_repository": "https://github.com/dryjins/RecSys-LLMs",
+  "course_revision": "86df0e8e84b1f37eb092a47295014d717fe41f50",
+  "model_repository": "mlx-community/Qwen3-1.7B-4bit",
+  "model_revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+  "data_archive_sha256": "d0d6cfe027732bab45fdcf9af80eff4fefddc789aedae9bdce0d3d6cfd05cfb6",
+  "source_files": {
+    "project/far-trans/extensions.py": "c80ddbe27846d2f0ca49ce4a66365f4951db2a226b141f5ce1b3b3fdc94114a9",
+    "project/far-trans/test_starter.py": "a3a86f98d67f2416a99b1ea70e495ab3b82b3a1e5a8f4a908f0a6bae8e53d1c1",
+    "project/far-trans/starter.py": "c19b21adeb824737d09835fb5b8818e2d310fee83e5af909eaf8897ea1705b24",
+    "project/far-trans-llm/test_ranker.py": "05fc614297b96dadccc8d1ba8bb59a96067b04b380e5ed598870627f36d98803",
+    "project/far-trans-llm/test_encoder.py": "b750ca9abf183ec3622c12674a42134b5412d0b901ac3d5e516149f055b1a880",
+    "project/far-trans-llm/data_adapter.py": "19958c7ae419dce69d475bb0cf39498eab0510a7f147785a4a10ca5ba67d35c2",
+    "project/far-trans-llm/encoder.py": "abfc9c9d4f65ede71cbc30d1d13594e33dd27d276103d4577db40809fa90aedd",
+    "project/far-trans-llm/runtime.py": "b807167090355b342bcab54bf39fed6c5a40bf7b74ffd7f1027768490333e5fd",
+    "project/far-trans-llm/ranker.py": "7c6b81794f7da10aab053074d86525b63d64aef10a08ff54ff5b6b8fa5de9f24"
+  }
+}

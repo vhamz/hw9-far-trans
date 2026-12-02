@@ -1,0 +1,11 @@
+.venv/
+course/
+data/
+models/
+outputs/
+__pycache__/
+*.pyc
+*.jsonl
+.DS_Store
+evidence/*private*
+evidence/model_api.json
