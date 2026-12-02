@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "methods": 4,
+    "per_user_metric_records": 400,
+    "all_users": 100,
+    "independent_ndcg_match": true,
+    "exact_protocol_match": true
+  },
+  "main_official": {
+    "methods": 5,
+    "per_user_metric_records": 500,
+    "all_users": 100,
+    "independent_ndcg_match": true,
+    "exact_protocol_match": true
+  },
+  "ablation_official": {
+    "methods": 5,
+    "per_user_metric_records": 500,
+    "all_users": 100,
+    "independent_ndcg_match": true,
+    "exact_protocol_match": true
+  },
+  "experiment": {
+    "methods": 7,
+    "per_user_metric_records": 700,
+    "all_users": 100,
+    "independent_ndcg_match": true,
+    "exact_protocol_match": true
+  },
+  "provided_ranker": {
+    "methods": 6,
+    "per_user_metric_records": 600,
+    "all_users": 100,
+    "independent_ndcg_match": true,
+    "exact_protocol_match": true
+  }
+}

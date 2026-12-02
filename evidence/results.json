@@ -1,0 +1,1108 @@
+{
+  "status": "complete",
+  "metrics": {
+    "ablation_no_history": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.017153927465712215,
+      "ndcg_at_10_nonempty": 0.1559447951428383
+    },
+    "cbf": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.020100011736078574,
+      "ndcg_at_10_nonempty": 0.18272737941889614
+    },
+    "latest_buy": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.027722649787649066,
+      "ndcg_at_10_nonempty": 0.2520240889786279
+    },
+    "latest_buy_or_sell": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.027107048693904026,
+      "ndcg_at_10_nonempty": 0.2464277153991275
+    },
+    "llm_tie": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.020100011736078574,
+      "ndcg_at_10_nonempty": 0.18272737941889614
+    },
+    "popularity": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.028590012799467643,
+      "ndcg_at_10_nonempty": 0.25990920726788763
+    },
+    "tie_rule": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.017153927465712215,
+      "ndcg_at_10_nonempty": 0.1559447951428383
+    },
+    "provided_llmrank": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.020100011736078574,
+      "ndcg_at_10_nonempty": 0.18272737941889614
+    }
+  },
+  "protocol_hash": "50efd4aeb415ba6f0c66dd0793a7c2033cdc32a42b86b58eebbca3e81eaf3417",
+  "users": 100,
+  "nonempty_truth_users": 11,
+  "eligible_assets": 767,
+  "tie_blocks": 198,
+  "users_with_ties": 92,
+  "methods": {
+    "llm_tie": {
+      "seconds": 124.38650175000657,
+      "new_calls": 185,
+      "cache_hits": 13,
+      "invalid_blocks": 20,
+      "repaired_blocks": 0,
+      "users_with_fallback": 20,
+      "users_changed_from_CBF": 24
+    },
+    "ablation_no_history": {
+      "seconds": 77.69428562499525,
+      "new_calls": 85,
+      "cache_hits": 113,
+      "invalid_blocks": 107,
+      "repaired_blocks": 0,
+      "users_with_fallback": 85,
+      "users_changed_from_CBF": 62
+    }
+  },
+  "generation_totals": {
+    "llm_tie": {
+      "unique_model_calls": 185,
+      "cache_hits": 13,
+      "new_generation_seconds": 123.93826725104009,
+      "new_input_tokens": 154769,
+      "new_output_tokens": 3144,
+      "budget_exhausted_blocks": 3,
+      "valid_blocks": 178
+    },
+    "ablation_no_history": {
+      "unique_model_calls": 85,
+      "cache_hits": 113,
+      "new_generation_seconds": 77.40135307697346,
+      "new_input_tokens": 45522,
+      "new_output_tokens": 5288,
+      "budget_exhausted_blocks": 107,
+      "valid_blocks": 91
+    }
+  },
+  "top10_changed_users": {
+    "llm_tie": 24,
+    "ablation_no_history": 62
+  },
+  "main_equals_CBF_for_every_user": true,
+  "joint_completely_valid_tie_users": 7,
+  "joint_valid_metrics": {
+    "llm_tie": 0.0,
+    "ablation_no_history": 0.0
+  },
+  "provided": {
+    "wall_seconds": 525.5618552090018,
+    "invalid_users": 36,
+    "repairs": 0,
+    "context_budget_failures": 0,
+    "runtime": {
+      "model": "mlx-community/Qwen3-1.7B-4bit",
+      "resolved_revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+      "backend": "MLX Metal",
+      "quantization_bits": 4,
+      "group_size": 64,
+      "seed": 42,
+      "temperature": 0.0,
+      "do_sample": false,
+      "thinking": false,
+      "context_limit": 8192,
+      "mlx_version": "0.32.5",
+      "mlx_lm_version": "0.32.2",
+      "transformers_version": "5.25.0",
+      "device": {
+        "device_name": "Apple M3 Pro",
+        "max_recommended_working_set_size": 30150672384,
+        "memory_size": 38654705664,
+        "architecture": "applegpu_g15s",
+        "max_buffer_length": 22613000192,
+        "resource_limit": 499000
+      },
+      "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "platform": "macOS-27.0.1-arm64-arm-64bit",
+      "cache_hits": 5,
+      "new_calls": 95,
+      "raw_invalid_count": 36,
+      "parse_repair_count": 0,
+      "shuffle_seed": null,
+      "history_events": 15,
+      "adaptation": "sequential_recency_only",
+      "response_log": "final_responses.jsonl",
+      "history_log": "ranker_responses.jsonl"
+    }
+  },
+  "official_starter_rechecks": {
+    "main_official": true,
+    "ablation_official": true
+  },
+  "runtime": {
+    "model": "mlx-community/Qwen3-1.7B-4bit",
+    "resolved_revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+    "backend": "MLX Metal",
+    "quantization_bits": 4,
+    "group_size": 64,
+    "seed": 42,
+    "temperature": 0.0,
+    "do_sample": false,
+    "thinking": false,
+    "context_limit": 8192,
+    "mlx_version": "0.32.5",
+    "mlx_lm_version": "0.32.2",
+    "transformers_version": "5.25.0",
+    "device": {
+      "device_name": "Apple M3 Pro",
+      "max_recommended_working_set_size": 30150672384,
+      "memory_size": 38654705664,
+      "architecture": "applegpu_g15s",
+      "max_buffer_length": 22613000192,
+      "resource_limit": 499000
+    },
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "model_load_seconds": 0.5106581250001909
+  },
+  "failures": [
+    {
+      "method": "llm_tie",
+      "block_size": 2,
+      "error": "ValueError: Not an exact permutation of block indices",
+      "response_excerpt": "[\"GRF000037009\", \"GRF000038007\"]",
+      "output_tokens": 27
+    },
+    {
+      "method": "llm_tie",
+      "block_size": 2,
+      "error": "ValueError: Not an exact permutation of block indices",
+      "response_excerpt": "[\n  1,\n  2\n]",
+      "output_tokens": 11
+    },
+    {
+      "method": "llm_tie",
+      "block_size": 2,
+      "error": "ValueError: Not an exact permutation of block indices",
+      "response_excerpt": "[\n  1,\n  2\n]",
+      "output_tokens": 11
+    },
+    {
+      "method": "llm_tie",
+      "block_size": 2,
+      "error": "ValueError: Not an exact permutation of block indices",
+      "response_excerpt": "[\n  1,\n  2\n]",
+      "output_tokens": 11
+    }
+  ],
+  "examples": [
+    {
+      "user_alias": "U030",
+      "relevant_ids": [
+        "GRS014003032",
+        "GRS191213008"
+      ],
+      "relevant_count": 2,
+      "history_buy_count": 81,
+      "distinct_bought_assets": 5,
+      "rankings": {
+        "ablation_no_history": [
+          "GRS015003007",
+          "GRS323003012",
+          "GRS014003032",
+          "GRS001003037",
+          "GRS004013009",
+          "100974271034",
+          "GRS003003035",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS449003003"
+        ],
+        "cbf": [
+          "GRS014003032",
+          "GRS015003007",
+          "GRS323003012",
+          "GRS001003037",
+          "GRS004013009",
+          "100974271034",
+          "GRS003003035",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS433003019"
+        ],
+        "latest_buy": [
+          "GRS014003032",
+          "GRS426003000",
+          "GRS015003007",
+          "GRS191213008",
+          "GRS323003012",
+          "GRS003003035",
+          "GRC4261213D5",
+          "GRS434003000",
+          "GRS393503008",
+          "GRS419003009"
+        ],
+        "latest_buy_or_sell": [
+          "GRS014003032",
+          "GRS426003000",
+          "GRS015003007",
+          "GRS191213008",
+          "GRS323003012",
+          "GRS003003035",
+          "GRC4261213D5",
+          "GRS434003000",
+          "GRS393503008",
+          "GRS419003009"
+        ],
+        "llm_tie": [
+          "GRS014003032",
+          "GRS015003007",
+          "GRS323003012",
+          "GRS001003037",
+          "GRS004013009",
+          "GRS003003035",
+          "100974271034",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS433003019"
+        ],
+        "popularity": [
+          "GRS003003035",
+          "GRS015003007",
+          "GRS014003032",
+          "GRC4261213D5",
+          "GRS323003012",
+          "GRS434003000",
+          "GRS393503008",
+          "GRS419003009",
+          "GRS426003000",
+          "GRS191213008"
+        ],
+        "tie_rule": [
+          "GRS015003007",
+          "GRS323003012",
+          "GRS014003032",
+          "GRS001003037",
+          "GRS004013009",
+          "GRS003003035",
+          "100974271034",
+          "GRS395363005",
+          "GRS426003000",
+          "GRS449003003"
+        ],
+        "provided_llmrank": [
+          "GRS014003032",
+          "GRS015003007",
+          "GRS323003012",
+          "GRS426003000",
+          "GRS001003037",
+          "GRS004013009",
+          "GRS395363005",
+          "GRS054061007",
+          "GRS070003009",
+          "GRS074083007"
+        ]
+      },
+      "metrics": {
+        "ablation_no_history": 0.3065735963827292,
+        "cbf": 0.6131471927654584,
+        "latest_buy": 0.8772153153380493,
+        "latest_buy_or_sell": 0.8772153153380493,
+        "llm_tie": 0.6131471927654584,
+        "popularity": 0.48381288316677695,
+        "tie_rule": 0.3065735963827292,
+        "provided_llmrank": 0.6131471927654584
+      },
+      "fallback_methods": [
+        "llm_tie",
+        "ablation_no_history"
+      ],
+      "block_details": [
+        {
+          "start": 0,
+          "stop": 3,
+          "ids": [
+            "GRS014003032",
+            "GRS015003007",
+            "GRS323003012"
+          ],
+          "rule": [
+            "GRS015003007",
+            "GRS323003012",
+            "GRS014003032"
+          ],
+          "score": 0.9922111942736856,
+          "method_outputs": {
+            "llm_tie": {
+              "raw": "[\n  0,\n  1,\n  2\n]",
+              "fallback": false,
+              "error": null
+            },
+            "ablation_no_history": {
+              "raw": "[\n  {\"ISIN\": \"GRS014003032\", \"assetCategory\": \"Stock\", \"assetName\": \"PIRAEUS FINANCIAL HOLDINGS S.A.\", \"assetSubCategory\": \"Large Cap\", \"historical_buying_users\": 2166, \"index\": 0, \"industry\": \"Banks - Regional\", \"marketID\": \"XATH\", \"sector\": \"Financial Services\", \"timestamp\": \"2018-01-02\"},\n  {\"ISIN\": \"GRS015003007\",",
+              "fallback": true,
+              "error": "ValueError: No JSON index array"
+            }
+          }
+        },
+        {
+          "start": 3,
+          "stop": 5,
+          "ids": [
+            "GRS001003037",
+            "GRS004013009"
+          ],
+          "rule": [
+            "GRS001003037",
+            "GRS004013009"
+          ],
+          "score": 0.8722403696211067,
+          "method_outputs": {
+            "llm_tie": {
+              "raw": "[\n  0,\n  1\n]",
+              "fallback": false,
+              "error": null
+            },
+            "ablation_no_history": {
+              "raw": "[\n  0,\n  1\n]",
+              "fallback": false,
+              "error": null
+            }
+          }
+        },
+        {
+          "start": 5,
+          "stop": 7,
+          "ids": [
+            "100974271034",
+            "GRS003003035"
+          ],
+          "rule": [
+            "GRS003003035",
+            "100974271034"
+          ],
+          "score": 0.8212881581497286,
+          "method_outputs": {
+            "llm_tie": {
+              "raw": "[\n  1,\n  2\n]",
+              "fallback": true,
+              "error": "ValueError: Not an exact permutation of block indices"
+            },
+            "ablation_no_history": {
+              "raw": "[\n  0,\n  1\n]",
+              "fallback": false,
+              "error": null
+            }
+          }
+        },
+        {
+          "start": 9,
+          "stop": 12,
+          "ids": [
+            "GRS433003019",
+            "GRS449003003",
+            "GRS520003005"
+          ],
+          "rule": [
+            "GRS449003003",
+            "GRS433003019",
+            "GRS520003005"
+          ],
+          "score": 0.6732056544055522,
+          "method_outputs": {
+            "llm_tie": {
+              "raw": "[\n  0,\n  1,\n  2\n]",
+              "fallback": false,
+              "error": null
+            },
+            "ablation_no_history": {
+              "raw": "[\n  {\"ISIN\": \"GRS449003003\", \"assetCategory\": \"Stock\", \"assetName\": \"CENTRIC MULTIMEDIA S.A. (CR)\", \"assetSubCategory\": \"unknown\", \"historical_buying_users\": 71, \"index\": 1, \"industry\": \"Asset Management\", \"marketID\": \"XATH\", \"sector\": \"Financial Services\", \"timestamp\": \"2018-01-02\"},\n  {\"ISIN\": \"GRS433003019\", \"assetCategory\": \"Stock",
+              "fallback": true,
+              "error": "ValueError: No JSON index array"
+            }
+          }
+        }
+      ],
+      "assets": {
+        "100974271034": {
+          "ISIN": "100974271034",
+          "assetName": "VIOHALCO SA (el-GR)",
+          "assetShortName": "ΒΙΟ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        },
+        "GRC4261213D5": {
+          "ISIN": "GRC4261213D5",
+          "assetName": "MOTOR OIL HELLAS CORINTH REFINERIES SA",
+          "assetShortName": "ΜΟΗΟ1",
+          "assetCategory": "Bond",
+          "assetSubCategory": "Corporate",
+          "marketID": "XATH",
+          "sector": "Corporate",
+          "industry": "Oil and Gas Extraction and Refining",
+          "timestamp": "2021-03-24"
+        },
+        "GRS001003037": {
+          "ISIN": "GRS001003037",
+          "assetName": "ATTICA BANK S.A",
+          "assetShortName": "ΑΤΤ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS003003035": {
+          "ISIN": "GRS003003035",
+          "assetName": "NATIONAL BANK OF GREECE",
+          "assetShortName": "ΕΤΕ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        },
+        "GRS004013009": {
+          "ISIN": "GRS004013009",
+          "assetName": "BANK OF GREECE (CR)",
+          "assetShortName": "ΕΛΛ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS014003032": {
+          "ISIN": "GRS014003032",
+          "assetName": "PIRAEUS FINANCIAL HOLDINGS S.A.",
+          "assetShortName": "ΠΕΙΡ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS015003007": {
+          "ISIN": "GRS015003007",
+          "assetName": "ALPHA SERVICES AND HOLDINGS S.A.",
+          "assetShortName": "ΑΛΦΑ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS191213008": {
+          "ISIN": "GRS191213008",
+          "assetName": "ELLAKTOR S.A. (CR)",
+          "assetShortName": "ΕΛΛΑΚΤΩΡ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Industrials",
+          "industry": "Engineering & Construction",
+          "timestamp": "2018-01-02"
+        },
+        "GRS323003012": {
+          "ISIN": "GRS323003012",
+          "assetName": "EUROBANK ERGASIAS SERVICES AND HOLDINGS S.A.",
+          "assetShortName": "ΕΥΡΩΒ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS393503008": {
+          "ISIN": "GRS393503008",
+          "assetName": "MYTILINAIOS SA",
+          "assetShortName": "ΜΥΤΙΛ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Industrials",
+          "industry": "Conglomerates",
+          "timestamp": "2018-01-02"
+        },
+        "GRS395363005": {
+          "ISIN": "GRS395363005",
+          "assetName": "HELLENIC EXCHANGES-ATHENS STOCK EXCHANGE S.A",
+          "assetShortName": "ΕΧΑΕ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Financial Data & Stock Exchanges",
+          "timestamp": "2018-01-02"
+        },
+        "GRS419003009": {
+          "ISIN": "GRS419003009",
+          "assetName": "OPAP SA",
+          "assetShortName": "ΟΠΑΠ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Consumer Cyclical",
+          "industry": "Gambling",
+          "timestamp": "2018-01-02"
+        },
+        "GRS426003000": {
+          "ISIN": "GRS426003000",
+          "assetName": "MOTOR OIL REFINERIES SA",
+          "assetShortName": "ΜΟΗ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Energy",
+          "industry": "Oil & Gas Refining & Marketing",
+          "timestamp": "2018-01-02"
+        },
+        "GRS433003019": {
+          "ISIN": "GRS433003019",
+          "assetName": "ALPHA  TRUST ANDROMEDA INVESTMENT TRUST S.A. (CR)",
+          "assetShortName": "ΑΝΔΡΟ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Asset Management",
+          "timestamp": "2018-01-02"
+        },
+        "GRS434003000": {
+          "ISIN": "GRS434003000",
+          "assetName": "PPC SA",
+          "assetShortName": "ΔΕΗ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Utilities",
+          "industry": "Utilities - Renewable",
+          "timestamp": "2018-01-02"
+        },
+        "GRS449003003": {
+          "ISIN": "GRS449003003",
+          "assetName": "CENTRIC MULTIMEDIA S.A. (CR)",
+          "assetShortName": "ΣΕΝΤΡ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Asset Management",
+          "timestamp": "2018-01-02"
+        },
+        "GRS054061007": {
+          "ISIN": "GRS054061007",
+          "assetName": "EL. D. MOUZAKIS  S.A. (CB)",
+          "assetShortName": "ΜΟΥΖΚ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        },
+        "GRS070003009": {
+          "ISIN": "GRS070003009",
+          "assetName": "KEKROPS S.A. (CR)",
+          "assetShortName": "ΚΕΚΡ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        },
+        "GRS074083007": {
+          "ISIN": "GRS074083007",
+          "assetName": "TITAN CEMENT COMPANY S.A. (CR)",
+          "assetShortName": "ΤΙΤΚ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        }
+      }
+    },
+    {
+      "user_alias": "U069",
+      "relevant_ids": [
+        "GRS003003035"
+      ],
+      "relevant_count": 1,
+      "history_buy_count": 24,
+      "distinct_bought_assets": 5,
+      "rankings": {
+        "ablation_no_history": [
+          "GRS117123000",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS314003005",
+          "GRS371113002",
+          "GRS385113006",
+          "GRS438003006",
+          "GRS469003024",
+          "GRS003003035",
+          "100974271034"
+        ],
+        "cbf": [
+          "GRS117123000",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS314003005",
+          "GRS371113002",
+          "GRS385113006",
+          "GRS438003006",
+          "GRS469003024",
+          "100974271034",
+          "GRS003003035"
+        ],
+        "latest_buy": [
+          "GRS372003004",
+          "GRS323003012",
+          "GRS314003005",
+          "GRS014003032",
+          "GRS003003035",
+          "GRS015003007",
+          "GRC4261213D5",
+          "GRS434003000",
+          "GRS393503008",
+          "GRS419003009"
+        ],
+        "latest_buy_or_sell": [
+          "GRS372003004",
+          "GRS461003006",
+          "GRS014003032",
+          "GRS323003012",
+          "GRS314003005",
+          "GRS412503005",
+          "GRS003003035",
+          "GRS457003002",
+          "GRS518003009",
+          "GRS015003007"
+        ],
+        "llm_tie": [
+          "GRS117123000",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS314003005",
+          "GRS371113002",
+          "GRS385113006",
+          "GRS438003006",
+          "GRS469003024",
+          "100974271034",
+          "GRS003003035"
+        ],
+        "popularity": [
+          "GRS003003035",
+          "GRS015003007",
+          "GRS014003032",
+          "GRC4261213D5",
+          "GRS323003012",
+          "GRS434003000",
+          "GRS393503008",
+          "GRS419003009",
+          "GRS426003000",
+          "GRS191213008"
+        ],
+        "tie_rule": [
+          "GRS314003005",
+          "GRS385113006",
+          "GRS469003024",
+          "GRS117123000",
+          "GRS371113002",
+          "GRS438003006",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS003003035",
+          "100974271034"
+        ],
+        "provided_llmrank": [
+          "GRS117123000",
+          "GRS118003003",
+          "GRS224003004",
+          "GRS314003005",
+          "GRS371113002",
+          "GRS385113006",
+          "GRS438003006",
+          "GRS469003024",
+          "100974271034",
+          "GRS003003035"
+        ]
+      },
+      "metrics": {
+        "ablation_no_history": 0.3010299956639812,
+        "cbf": 0.2890648263178879,
+        "latest_buy": 0.38685280723454163,
+        "latest_buy_or_sell": 0.3333333333333333,
+        "llm_tie": 0.2890648263178879,
+        "popularity": 1.0,
+        "tie_rule": 0.3010299956639812,
+        "provided_llmrank": 0.2890648263178879
+      },
+      "fallback_methods": [
+        "ablation_no_history"
+      ],
+      "block_details": [
+        {
+          "start": 0,
+          "stop": 8,
+          "ids": [
+            "GRS117123000",
+            "GRS118003003",
+            "GRS224003004",
+            "GRS314003005",
+            "GRS371113002",
+            "GRS385113006",
+            "GRS438003006",
+            "GRS469003024"
+          ],
+          "rule": [
+            "GRS314003005",
+            "GRS385113006",
+            "GRS469003024",
+            "GRS117123000",
+            "GRS371113002",
+            "GRS438003006",
+            "GRS118003003",
+            "GRS224003004"
+          ],
+          "score": 0.8706902336708259,
+          "method_outputs": {
+            "llm_tie": {
+              "raw": "[\n  0,\n  1,\n  2,\n  3,\n  4,\n  5,\n  6,\n  7\n]",
+              "fallback": false,
+              "error": null
+            },
+            "ablation_no_history": {
+              "raw": "[\n  0,\n  1,\n  2,\n  3,\n  4,\n  5,\n  6,\n  7\n]",
+              "fallback": false,
+              "error": null
+            }
+          }
+        },
+        {
+          "start": 8,
+          "stop": 10,
+          "ids": [
+            "100974271034",
+            "GRS003003035"
+          ],
+          "rule": [
+            "GRS003003035",
+            "100974271034"
+          ],
+          "score": 0.8401360406366961,
+          "method_outputs": {
+            "llm_tie": {
+              "raw": "[\n  0,\n  1\n]",
+              "fallback": false,
+              "error": null
+            },
+            "ablation_no_history": {
+              "raw": "[\n  {\"ISIN\": \"100974271034\", \"assetCategory\": \"Stock\", \"assetName\": \"VIOHALCO SA (el-GR)\", \"assetSubCategory\": \"Large Cap\", \"historical_buying_users\": 255, \"index\": 0, \"industry\": \"unknown\", \"marketID\": \"XATH\", \"sector\": \"unknown\", \"timestamp\": \"2018-01-02\"},\n  {\"ISIN\": \"GRS003003035\", \"assetCategory\": \"Stock",
+              "fallback": true,
+              "error": "ValueError: No JSON index array"
+            }
+          }
+        }
+      ],
+      "assets": {
+        "100974271034": {
+          "ISIN": "100974271034",
+          "assetName": "VIOHALCO SA (el-GR)",
+          "assetShortName": "ΒΙΟ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        },
+        "GRC4261213D5": {
+          "ISIN": "GRC4261213D5",
+          "assetName": "MOTOR OIL HELLAS CORINTH REFINERIES SA",
+          "assetShortName": "ΜΟΗΟ1",
+          "assetCategory": "Bond",
+          "assetSubCategory": "Corporate",
+          "marketID": "XATH",
+          "sector": "Corporate",
+          "industry": "Oil and Gas Extraction and Refining",
+          "timestamp": "2021-03-24"
+        },
+        "GRS003003035": {
+          "ISIN": "GRS003003035",
+          "assetName": "NATIONAL BANK OF GREECE",
+          "assetShortName": "ΕΤΕ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        },
+        "GRS014003032": {
+          "ISIN": "GRS014003032",
+          "assetName": "PIRAEUS FINANCIAL HOLDINGS S.A.",
+          "assetShortName": "ΠΕΙΡ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS015003007": {
+          "ISIN": "GRS015003007",
+          "assetName": "ALPHA SERVICES AND HOLDINGS S.A.",
+          "assetShortName": "ΑΛΦΑ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS117123000": {
+          "ISIN": "GRS117123000",
+          "assetName": "LOULIS FOOD INGREDIENTS",
+          "assetShortName": "ΛΟΥΛΗ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS118003003": {
+          "ISIN": "GRS118003003",
+          "assetName": "C. SARANTOPOULOS FLOUR MILLS S.A. (CR)",
+          "assetShortName": "ΣΑΡΑΝ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS191213008": {
+          "ISIN": "GRS191213008",
+          "assetName": "ELLAKTOR S.A. (CR)",
+          "assetShortName": "ΕΛΛΑΚΤΩΡ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Industrials",
+          "industry": "Engineering & Construction",
+          "timestamp": "2018-01-02"
+        },
+        "GRS224003004": {
+          "ISIN": "GRS224003004",
+          "assetName": "KRE.KA S.A. (CR)",
+          "assetShortName": "ΚΡΕΚΑ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS314003005": {
+          "ISIN": "GRS314003005",
+          "assetName": "MARFIN INVESTEMENT GROUP S.A.",
+          "assetShortName": "ΜΙΓ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS323003012": {
+          "ISIN": "GRS323003012",
+          "assetName": "EUROBANK ERGASIAS SERVICES AND HOLDINGS S.A.",
+          "assetShortName": "ΕΥΡΩΒ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Financial Services",
+          "industry": "Banks - Regional",
+          "timestamp": "2018-01-02"
+        },
+        "GRS371113002": {
+          "ISIN": "GRS371113002",
+          "assetName": "KRETA FARM S.A. (CR)",
+          "assetShortName": "ΚΡΕΤΑ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS372003004": {
+          "ISIN": "GRS372003004",
+          "assetName": "IKTINOS HELLAS S.A (CR)",
+          "assetShortName": "ΙΚΤΙΝ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Industrials",
+          "industry": "Building Products & Equipment",
+          "timestamp": "2018-01-02"
+        },
+        "GRS385113006": {
+          "ISIN": "GRS385113006",
+          "assetName": "EVROFARMA SA (CR)",
+          "assetShortName": "ΕΒΡΟΦ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS393503008": {
+          "ISIN": "GRS393503008",
+          "assetName": "MYTILINAIOS SA",
+          "assetShortName": "ΜΥΤΙΛ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Industrials",
+          "industry": "Conglomerates",
+          "timestamp": "2018-01-02"
+        },
+        "GRS412503005": {
+          "ISIN": "GRS412503005",
+          "assetName": "DROMEAS S.A.  (CR)",
+          "assetShortName": "ΔΡΟΜΕ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Cyclical",
+          "industry": "Furnishings, Fixtures & Appliances",
+          "timestamp": "2018-01-02"
+        },
+        "GRS419003009": {
+          "ISIN": "GRS419003009",
+          "assetName": "OPAP SA",
+          "assetShortName": "ΟΠΑΠ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Consumer Cyclical",
+          "industry": "Gambling",
+          "timestamp": "2018-01-02"
+        },
+        "GRS426003000": {
+          "ISIN": "GRS426003000",
+          "assetName": "MOTOR OIL REFINERIES SA",
+          "assetShortName": "ΜΟΗ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Energy",
+          "industry": "Oil & Gas Refining & Marketing",
+          "timestamp": "2018-01-02"
+        },
+        "GRS434003000": {
+          "ISIN": "GRS434003000",
+          "assetName": "PPC SA",
+          "assetShortName": "ΔΕΗ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Utilities",
+          "industry": "Utilities - Renewable",
+          "timestamp": "2018-01-02"
+        },
+        "GRS438003006": {
+          "ISIN": "GRS438003006",
+          "assetName": "FLOUR MILLS KEPENOS S.A. (CR)",
+          "assetShortName": "ΚΕΠΕΝ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS457003002": {
+          "ISIN": "GRS457003002",
+          "assetName": "NEWSPHONE HELLAS S.A. AUDIOTEX (CR)",
+          "assetShortName": "ΝΙΟΥΣ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "",
+          "industry": "",
+          "timestamp": "2018-01-02"
+        },
+        "GRS461003006": {
+          "ISIN": "GRS461003006",
+          "assetName": "Logismos INFORMATION SYSTEMS S.A. (CR)",
+          "assetShortName": "ΛΟΓΟΣ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Technology",
+          "industry": "Software - Application",
+          "timestamp": "2018-01-02"
+        },
+        "GRS469003024": {
+          "ISIN": "GRS469003024",
+          "assetName": "KRI- KRI MILK INDUSTRY S.A. (CR)",
+          "assetShortName": "ΚΡΙ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "",
+          "marketID": "XATH",
+          "sector": "Consumer Defensive",
+          "industry": "Packaged Foods",
+          "timestamp": "2018-01-02"
+        },
+        "GRS518003009": {
+          "ISIN": "GRS518003009",
+          "assetName": "HOLDING COMPANY ADMIE IPTO S.A.",
+          "assetShortName": "ΑΔΜΗΕ",
+          "assetCategory": "Stock",
+          "assetSubCategory": "Large Cap",
+          "marketID": "XATH",
+          "sector": "Utilities",
+          "industry": "Utilities - Independent Power Producers",
+          "timestamp": "2018-01-02"
+        }
+      }
+    }
+  ]
+}
